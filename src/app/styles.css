@@ -1,0 +1,119 @@
+:root {
+  font-family: Inter, ui-rounded, system-ui, sans-serif;
+  color: #18253d;
+  background: #f5f8ff;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 4rem) 1rem;
+}
+.app-header {
+  max-width: 42rem;
+}
+.eyebrow {
+  color: #3157a5;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.05;
+  margin: 0.4rem 0 1rem;
+}
+.intro {
+  color: #4a5b78;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+.board {
+  align-items: center;
+  background:
+    repeating-linear-gradient(0deg, #ffffff, #ffffff 31px, #edf2ff 32px),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 31px,
+      #edf2ff 32px
+    );
+  border: 3px solid #b8c8ef;
+  border-radius: 1.25rem;
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  min-height: 20rem;
+  padding: 1.5rem;
+}
+.level-title {
+  color: #3157a5;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+.level-prompt {
+  color: #18253d;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+}
+.level-objective {
+  color: #4a5b78;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+  text-align: left;
+}
+.board-status {
+  border-top: 1px solid #e2e9fb;
+  color: #6a7c9d;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+  padding-top: 1rem;
+}
+.board-message {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgb(31 57 107 / 12%);
+  max-width: 30rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+.board-message h2 {
+  margin-top: 0;
+}
+.board-message p {
+  color: #4a5b78;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

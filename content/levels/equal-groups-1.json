@@ -1,0 +1,7 @@
+{
+  "id": "equal-groups-1",
+  "title": "Marble groups",
+  "prompt": "Amy has three times as many marbles as Ben. Together they have 48 marbles. How many marbles does Ben have?",
+  "learningObjective": "Represent equal groups with bars and find an unknown part.",
+  "initialTools": ["bar"]
+}
